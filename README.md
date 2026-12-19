@@ -60,7 +60,7 @@ No build tools or package installation are required.
 
 ## Live Demo
 
-- GitHub Pages: `https://<your-github-username>.github.io/<your-repo-name>/`
+- GitHub Pages: `https://creatifycode.github.io/Omnifood-landingPage/`
 
 > Replace the URL above with your actual GitHub Pages link after deployment.
 
