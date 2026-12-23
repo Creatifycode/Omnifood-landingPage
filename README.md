@@ -1,49 +1,54 @@
-﻿# Omnifood
+﻿# Omnifood Landing Page
 
-Omnifood is a static landing page for a fictional premium food delivery service. It showcases a clean, responsive single-page marketing site built with HTML and CSS.
+A static, responsive landing page for Omnifood — a fictional premium food delivery service. Built with semantic HTML, custom CSS, and a small jQuery snippet for smooth in-page navigation.
 
-## Features
+**Live Demo:** [https://creatifycode.github.io/Omnifood-landingPage/](https://creatifycode.github.io/Omnifood-landingPage/)
 
-- Hero section with clear call-to-action buttons
-- Feature highlights for the service
-- Responsive meals gallery with hover effects
-- "How it works" steps with app download links
-- Cities section with social handles
-- Customer testimonials
-- Pricing plans
-- Contact/sign-up form with accessible labels
-- Smooth in-page anchor scrolling
-- Mobile-friendly responsive layout
+## Key Features
+
+- **Single-page marketing layout** — hero, features, meals gallery, how-it-works, cities, testimonials, pricing plans, and contact form sections.
+- **Responsive design** — mobile/tablet/desktop layouts with media query breakpoints at `1200px`, `1024px`, `768px`, and `480px`.
+- **Semantic HTML structure** — uses `header`, `nav`, `section`, `footer`, `figure`, `blockquote`, and `form` elements.
+- **Accessibility-minded markup** — image `alt` text, form `label`/`id` pairings, required fields, and `aria-label`s on icon-only social links.
+- **Smooth in-page scrolling** — anchor navigation handled with a small inline jQuery script.
+- **UI polish** — hover/transition effects on buttons, links, and meal gallery images.
+- **Zero-build static site** — no package manager, bundler, or build step required.
 
 ## Tech Stack
 
-- **HTML5** for structure
-- **CSS3** for styling and layout
-- **Responsive media queries** for tablet and mobile support
-- **jQuery** (CDN) for smooth scrolling behavior
-- **Ionicons** (CDN) for icons
-- **Google Fonts** (Lato)
+- **HTML5**
+- **CSS3** (custom styles + media queries)
+- **JavaScript** (inline script for smooth anchor scrolling)
+- **[jQuery 3.5.1](https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js)** (CDN)
+- **[Ionicons 8.0.13](https://ionic.io/ionicons)** (CDN)
+- **[Google Fonts — Lato](https://fonts.google.com/specimen/Lato)**
+- **Vendor CSS (local):** `vendors/css/normalize.css`, `vendors/css/grid.css`
 
-## Folder Structure
+## Project Structure
 
 ```text
-food project/
-├── index.html
+Omnifood-landingPage/
 ├── .gitignore
+├── index.html
 ├── README.md
 ├── resources/
 │   ├── css/
-│   │   ├── style.css
-│   │   └── queries.css
+│   │   ├── queries.css
+│   │   └── style.css
 │   └── img/
-│       ├── hero-image.jpeg
-│       ├── flogo.jpg
-│       ├── phone.webp
 │       ├── apple.png
-│       ├── g.webp
+│       ├── c1.jpg
+│       ├── c2.jpg
+│       ├── c3.jpg
 │       ├── f1.webp ... f8.webp
-│       ├── c1.jpg ... c3.jpg
-│       ├── india.jpg, usa.jpg, italy.jpg, france.jpg
+│       ├── flogo.jpg
+│       ├── france.jpg
+│       ├── g.webp
+│       ├── hero-image.jpeg
+│       ├── india.jpg
+│       ├── italy.jpg
+│       ├── phone.webp
+│       └── usa.jpg
 └── vendors/
     └── css/
         ├── grid.css
@@ -52,19 +57,26 @@ food project/
 
 ## Local Setup
 
-1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Creatifycode/Omnifood-landingPage.git
+   cd Omnifood-landingPage
+   ```
+2. Run locally (pick one):
+   - Open `index.html` directly in your browser, or
+   - Serve the folder with a simple static server (recommended for consistent asset loading):
+     ```bash
+     python -m http.server 8000
+     ```
+     Then visit `http://localhost:8000`.
 
-No build tools or package installation are required.
+## Deployment
 
-## Live Demo
+This project is deployed as a static site via **GitHub Pages** from the repository:
 
-- GitHub Pages: `https://creatifycode.github.io/Omnifood-landingPage/`
+- Live URL: [https://creatifycode.github.io/Omnifood-landingPage/](https://creatifycode.github.io/Omnifood-landingPage/)
 
-> Replace the URL above with your actual GitHub Pages link after deployment.
+## Notes & License
 
-## Notes
-
-- This is a static front-end project (no backend form handling).
-- Images and vendor assets are included locally in the project.
+- **License:** No license specified.
+- **Static demo limitations:** This is a front-end-only demo. The signup/contact form uses `action="#"` and does not submit to a backend, and several footer/app-store/social links are placeholder `href="#"` links.
